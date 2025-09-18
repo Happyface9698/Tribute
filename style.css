@@ -1,0 +1,20 @@
+body {
+	color:#7554A3;
+	background-color:#00f229;
+  font-family:fonts;
+  text-align:center;
+}
+.title{
+  width:100px;
+  height:100px;
+  object-fit:cover;
+  border-radius:50%;
+}
+@font-face{
+  font-family: "fonts";
+  src: url("Halloweenn-qZjZd.otf");
+ } 
+.footer{
+  width:10;
+  height:auto;
+ }
